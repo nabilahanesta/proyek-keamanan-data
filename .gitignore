@@ -1,0 +1,5 @@
+# Abaikan file konfigurasi PHP
+config.php
+
+# Abaikan semua file .sql
+*.sql
